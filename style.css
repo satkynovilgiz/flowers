@@ -21,16 +21,6 @@ body {
   padding: 50px 0px;
 }
 
-.night {
-  position: fixed;
-  left: 50%;
-  top: 0;
-  transform: translateX(-50%);
-  width: 100%;
-  height: 100%;
-  filter: blur(0.1vmin);
-}
-
 .flowers {
   position: relative;
   transform: scale(0.9);
@@ -160,7 +150,7 @@ body {
   height: 8vmin;
   transform-origin: bottom left;
   border-radius: 4vmin 10vmin 4vmin 4vmin;
-  transform: translate(0%, 18%) rotateX(70deg) rotate(-43deg);
+  transform: translate(-0%, 18%) rotateX(70deg) rotate(-43deg);
   background-image: linear-gradient(to top, #39c6d6, #a7ffee);
   z-index: 1;
   opacity: 0.8;

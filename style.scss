@@ -7,18 +7,41 @@
 }
 
 :root {
-  --dark-color: #000;
+  color-scheme: dark;
+  --dark-color: #0a1016;
+  --text-color: #edf6f1;
+  --muted-color: #abbdbd;
+  --accent-color: #b5f4d7;
 }
 
 body {
-  display: flex;
-  align-items: flex-end;
-  justify-content: center;
-  min-height: 100vh;
   background-color: var(--dark-color);
+  color: var(--text-color);
+  font-family: system-ui, sans-serif;
+}
+
+.garden {
+  display: grid;
+  align-items: center;
+  gap: clamp(2rem, 5vw, 5rem);
+  max-width: 100rem;
+  min-height: 100vh;
+  min-height: 100svh;
+  margin-inline: auto;
+  padding: clamp(1.25rem, 4vw, 4rem);
+}
+
+.garden__scene {
+  position: relative;
+  display: grid;
+  align-items: end;
+  justify-items: center;
+  min-width: 0;
+  height: clamp(20rem, 70vh, 53rem);
   overflow: hidden;
+  isolation: isolate;
   perspective: 1000px;
-  padding: 50px 0px;
+  background: #0c2229;
 }
 
 .flowers {

@@ -1058,5 +1058,18 @@ body {
     margin-top: 0.875rem;
   }
 }
+@media (orientation: landscape) and (max-height: 34rem) and (min-width: 36rem) {
+  .garden {
+    grid-template-columns: minmax(13rem, 0.8fr) minmax(0, 1.2fr);
+    gap: 1.25rem;
+    padding: 1rem max(1rem, env(safe-area-inset-right)) 1rem max(1rem, env(safe-area-inset-left));
+  }
+  .garden__intro h1 {
+    font-size: clamp(2.75rem, 8vw, 4.5rem);
+  }
+  .garden__scene {
+    block-size: max(15rem, 100svh - 2rem);
+  }
+}
 
 /*# sourceMappingURL=style.css.map */

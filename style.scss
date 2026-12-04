@@ -1399,3 +1399,16 @@ body {
   container-type: size;
 }
 
+@media (min-width: 64rem) {
+  .garden {
+    grid-template-columns: minmax(15rem, 0.78fr) minmax(0, 1.65fr);
+  }
+
+  .garden__title-break {
+    display: initial;
+  }
+
+  .garden__scene {
+    block-size: clamp(25rem, 82svh, 56rem);
+  }
+}

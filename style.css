@@ -1109,4 +1109,33 @@ body {
   animation-play-state: paused;
 }
 
+.garden__motion {
+  min-height: 2.75rem;
+  margin-top: 1.5rem;
+  padding: 0.55rem 1rem;
+  border: 1px solid rgba(145, 200, 177, 0.4);
+  border-radius: 2rem;
+  background: #152621;
+  color: var(--accent-color);
+  font: inherit;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+@media (hover: hover) {
+  .garden__motion:hover {
+    border-color: var(--accent-color);
+  }
+}
+.garden__motion[aria-pressed=true] {
+  border-color: var(--accent-color);
+  background: var(--accent-color);
+  color: #152621;
+}
+
+.garden__motion:focus-visible {
+  outline: 2px solid var(--accent-color);
+  outline-offset: 4px;
+}
+
 /*# sourceMappingURL=style.css.map */

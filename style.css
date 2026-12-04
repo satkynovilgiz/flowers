@@ -994,10 +994,6 @@ body {
     transform: scale(0);
   }
 }
-.not-loaded * {
-  animation-play-state: paused !important;
-}
-
 .garden__intro h1 {
   font-family: Georgia, "Times New Roman", serif;
   font-size: clamp(3.25rem, 8vw, 8rem);
@@ -1094,6 +1090,18 @@ body {
   background: linear-gradient(to top, #071815, transparent);
   pointer-events: none;
   content: "";
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flowers,
+  .flowers *,
+  .flowers *::before,
+  .flowers *::after {
+    animation: none !important;
+  }
+  .flower__light {
+    visibility: hidden;
+  }
 }
 
 /*# sourceMappingURL=style.css.map */

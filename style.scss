@@ -1458,3 +1458,28 @@ body {
     block-size: max(15rem, calc(100svh - 2rem));
   }
 }
+
+.garden__scene {
+  border: 1px solid #ffffff24;
+  border-radius: clamp(1rem, 2.4vw, 2rem);
+  background:
+    radial-gradient(ellipse at 54% 79%, #215649 0%, transparent 56%),
+    radial-gradient(ellipse at 31% 29%, #22354a 0%, transparent 60%),
+    linear-gradient(160deg, #0d1726 5%, #10272b 75%);
+  box-shadow: 0 1.75rem 5rem #0005;
+}
+
+.garden__scene::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    radial-gradient(circle at 16% 20%, #d0efeea6 0 1px, transparent 2px),
+    radial-gradient(circle at 34% 12%, #d0efee73 0 1px, transparent 2px),
+    radial-gradient(circle at 63% 18%, #d0efee8c 0 1px, transparent 2px),
+    radial-gradient(circle at 80% 32%, #d0efeea6 0 1px, transparent 2px),
+    radial-gradient(circle at 90% 13%, #d0efee66 0 1px, transparent 2px),
+    radial-gradient(circle at 19% 45%, #d0efee66 0 1px, transparent 2px),
+    radial-gradient(circle at 70% 41%, #d0efee66 0 1px, transparent 2px);
+  content: "";
+}

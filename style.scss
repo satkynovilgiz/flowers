@@ -1503,3 +1503,9 @@ body {
     visibility: hidden;
   }
 }
+
+.garden__scene--paused .flowers *,
+.garden__scene--paused .flowers *::before,
+.garden__scene--paused .flowers *::after {
+  animation-play-state: paused;
+}

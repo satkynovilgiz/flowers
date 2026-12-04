@@ -1412,3 +1412,15 @@ body {
     block-size: clamp(25rem, 82svh, 56rem);
   }
 }
+
+@media (min-width: 40rem) and (max-width: 63.999rem) {
+  .garden {
+    align-content: center;
+    gap: 2rem;
+    padding: clamp(1.75rem, 5vw, 3.5rem);
+  }
+
+  .garden__scene {
+    block-size: clamp(25rem, 67svh, 48rem);
+  }
+}
